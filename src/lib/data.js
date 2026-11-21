@@ -1,5 +1,5 @@
 // GANTI nomor WhatsApp (format internasional tanpa +, contoh: 62812xxxxxxx)
-export const WA_NUMBER = '6281234567890'
+export const WA_NUMBER = '6283125798120'
 
 export const waLink = (
   msg = 'Halo 9 Dragon! Saya mau pesan paket hemat kuliah. Boleh minta menu hari ini?',

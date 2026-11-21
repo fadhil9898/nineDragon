@@ -3,8 +3,7 @@ import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 
-// GANTI dengan domain asli setelah deploy
-const SITE = 'https://9dragon.vercel.app'
+const SITE = 'https://9dragon-market.vercel.app'
 
 export const metadata = {
   metadataBase: new URL(SITE),
