@@ -5,8 +5,8 @@ import { NAV_LINKS } from '../lib/data'
 import { useSite } from './SiteProvider'
 
 const makeSocials = (waLink, email) => [
-  { icon: Camera, label: 'Instagram', href: 'https://instagram.com/' },
-  { icon: Music2, label: 'TikTok', href: 'https://tiktok.com/' },
+  { icon: Camera, label: 'Instagram', href: 'https://www.instagram.com/moch_fadhlil?bqrl=MW5yMXI4Mzh6d3A5Mw%3D%3D&utm_source=qr' },
+  { icon: Music2, label: 'TikTok', href: 'https://www.tiktok.com/@verldolaga?_r=1&_t=ZS-9BZqs89axDI' },
   { icon: MessageCircle, label: 'WhatsApp', href: waLink() },
   { icon: Mail, label: 'Email', href: 'mailto:' + email },
 ]
